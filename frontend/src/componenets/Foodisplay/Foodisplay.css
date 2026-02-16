@@ -1,0 +1,13 @@
+.Food-Display{
+    margin-top: 30px;
+} 
+.Food-Display h2{
+    font-size: max(vw,24px);
+}
+.Foodisplay_list{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(240px ,1fr) );
+    margin-top: 30px;
+    gap: 30px;
+    row-gap: 50px;
+}
